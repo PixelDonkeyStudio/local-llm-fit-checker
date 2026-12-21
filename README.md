@@ -1,5 +1,9 @@
 # Local LLM Fit Checker
 
+English | [简体中文](README.zh-CN.md)
+
+![Local LLM Fit Checker demo](assets/demo.svg)
+
 **Will it fit on your GPU? Is that GGUF safe to run?** A free, browser-only checker for local LLM users on 8–32GB GPUs.
 
 👉 **Use it free:** https://muse.ai/s/local-llm-fit-checker-pxd6xixyixxxw7axl/PLN_z1DKX4T-bwkI74iCvw22uLeRz4UsEdLZLvMxQao
